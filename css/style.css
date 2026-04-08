@@ -1,0 +1,254 @@
+/* ===== Estilos generales ===== */
+body {
+    /* Color de fondo suave para toda la página */
+    background-color: indigo;
+    /* Fuente principal para todo el sitio */
+    font-family: Arial, sans-serif;
+    /* Quitar márgenes por defecto del navegador */
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Encabezado ===== */
+header {
+    position: relative; /* Permite ubicar el logo sin afectar el texto */
+    /* Centrar todo el contenido del encabezado */
+    text-align: center;
+    /* Color del texto del encabezado */
+    color: gold;
+    /* Espacio interno alrededor del texto */
+    padding: 20px;
+    text-shadow: 2px 2px 4px #000000; /* Sombra negra para dar contraste y brillo */
+}
+
+/* ===== Logo dentro del encabezado ===== */
+header img {
+    position: absolute; /* Saca el logo del flujo normal */
+    left: 40px;  /* Lo coloca fijo a la izquierda */
+    top: 20px;   /* Ajusta la altura */
+    width: 180px; /* Tamaño del logo */
+}
+
+/* ===== Título principal ===== */
+.titulo-principal {
+    font-size: 45px;    /* Más grande y protagonista */
+    font-style: italic;        /* Cursiva elegante */
+    font-weight: bold; /* Negrita */
+    margin: 10px 0;    /* Quita espacio extra */
+    line-height: 1.2; /* Más espacio entre líneas */
+}
+
+/* ===== Subtítulo ===== */
+header h1:not(.titulo-principal) {
+    font-size: 32px;           /* Más pequeño que el principal */
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+header h2 {
+    font-size: 22px;           /* Tamaño discreto */
+    font-style: italic;        /* Cursiva elegante */
+    margin-top: 10px;          /* Más espacio arriba */
+    letter-spacing: 1px;       /* Espacio entre letras */
+    color: #f0e68c;            /* color del texto */
+    line-height: 1.4;          /* Espacio entre líneas */
+}
+
+/* ===== Menú principal ===== */
+.menu-principal {
+    background-color: darkred;   /* Color de Franja visible */
+    padding: 10px 40px;          /* Espacio interno */
+    text-align: right;           /* Alinea los enlaces a la derecha */
+    width: 100%;                 /* Que ocupe todo el ancho */
+    display: block;              /* Fuerza bloque horizontal */
+    margin-top: 10px;            /* Espacio debajo del encabezado/logo */
+    box-sizing: border-box;      /* Incluye el padding dentro del ancho total */
+}
+
+.menu-principal ul {
+    list-style-type: none;       /* Quita viñetas */
+    margin: 0;
+    padding: 0;
+}
+
+.menu-principal ul li {
+    display: inline-block;       /* Enlaces en horizontal */
+    margin: 0 15px;
+}
+
+.menu-principal ul li a {
+    color: gold;                 /* color */
+    text-decoration: none;       /* Sin subrayado */
+    font-weight: bold;
+}
+
+.menu-principal ul li a:hover {
+    color: white;                /* Cambia de color de blanco al pasar el mouse */
+}
+
+/* ===== Ajustes de responsividad ===== */
+img {
+    max-width: 100%;   /* La imagen nunca será más ancha que la pantalla */
+    height: auto;      /* Mantiene la proporción original */
+}
+
+video {
+    max-width: 100%;   /* El video se ajusta al ancho disponible */
+    height: auto;      /* Mantiene proporción */
+}
+
+body {
+    overflow-x: hidden; /* Evita el scroll horizontal si algo se desborda */
+}
+
+/* ===== Estilos para los párrafos principales ===== */
+section p, article p {
+    max-width: 800px;        /* Limita el ancho del texto para que no ocupe toda la pantalla */
+    margin: 20px auto;       /* Centra los párrafos horizontalmente */
+    text-align: justify;     /* Texto justificado para elegancia */
+    line-height: 1.6;        /* Espaciado entre líneas para mejor lectura */
+    color: rgb(240, 226, 149);  /* color de letra */
+    font-size: 18px;         /* Tamaño de letra */
+}
+
+/* ===== Estilos para títulos de secciones ===== */
+section h2 {
+    text-align: center;       /* Centra el título */
+    color: gold;              /* Color */
+    font-size: 28px;          /* Tamaño destacado */
+    margin: 30px 0 20px 0;    /* Espacio arriba y abajo */
+    text-shadow: 2px 2px 4px #000000; /* Sombra para dar contraste */
+}
+
+/* ===== Imagen principal ===== */
+section img {
+    /* Centrar la imagen */
+    display: block;
+    margin: 20px auto;
+    /* Borde decorativo alrededor de la imagen */
+    border: 3px solid #ccc;
+}
+
+/* ===== Audios en horizontal ===== */
+.audio-section {
+    display: flex;              /* Activa flexbox */
+    justify-content: center;    /* Centra horizontalmente */
+    gap: 40px;                  /* Espacio entre cada audio */
+    margin: 20px 0;
+}
+
+.audio-section figure {
+    text-align: center;         /* Centra el título del audio */
+    color: white;               /* Texto en blanco para contraste */
+}
+
+/* ===== Video centrado ===== */
+section video {
+    display: block;
+    margin: 20px auto;          /* Centra el video */
+    border: 3px solid gold;     /* Opcional: borde dorado */
+}
+
+/* ===== Pie de página ===== */
+footer {
+    /* Centrar el texto del pie de página */
+    text-align: center;
+    /* Tamaño más pequeño para el texto */
+    font-size: 14px;
+    /* Color gris para diferenciarlo */
+    color: gray;
+    /* Espacio interno */
+    padding: 10px;
+}
+/* ===== Lista ordenada (Logros por Año) ===== */
+ol {
+    padding: 20px 40px;          /* Espacio interno */
+    border-radius: 8px;          /* Esquinas redondeadas */
+    max-width: 600px;            /* Ancho máximo */
+    margin: 0 auto 30px auto;    /* Centrado horizontal y espacio abajo */
+}
+
+ol li {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #dce068;                 /* Color Texto */
+}
+
+/* ===== Tablas ===== */
+table {
+    border-collapse: collapse;   /* Une los bordes */
+    margin-left: auto;           /* le dice al navegador que el margen izquierdo se ajuste automáticamente */
+    margin-right: auto;          /* lo mismo, pero para el margen derecho */
+    color: gold;                 /* color */
+}
+
+table, th, td {
+    border: 1px solid gold;      /* color de Bordes */
+}
+
+th, td {
+    padding: 8px;                /* Espaciado interno */
+    text-align: center;          /* Centra el contenido */
+}
+
+
+/* ===== Sección Contáctenos ===== */
+.contacto {
+    text-align: center;     /* Centra todo el contenido */
+    margin: 40px auto;      /* Espacio alrededor y centrado */
+}
+
+.contacto h2,
+.contacto a {
+    color: gold;            /* color Texto  */
+    text-decoration: none;  /* Quita subrayado en el enlace */
+    font-size: 20px;        /* Tamaño cómodo */
+    font-weight: bold;
+    transition: color 0.3s; /* Animación suave al cambiar color */
+}
+
+.contacto a:hover {
+    color: red;             /* Cambia a rojo al pasar el mouse */
+}
+
+/* ===== Ajustes para formulario de contacto ===== */
+.contacto form {
+    max-width: 600px;       /* Ancho máximo del formulario */
+    margin: 0 auto;         /* Centra el formulario */
+    text-align: left;       /* Alinea etiquetas y campos */
+}
+
+.contacto label {
+    display: block;         /* Cada etiqueta en su propia línea */
+    margin: 10px 0 5px;     /* Espacio arriba y abajo */
+    color: gold;            /* Texto dorado */
+    font-weight: bold;
+}
+
+.contacto input,
+.contacto textarea {
+    width: 100%;            /* Campos ocupan todo el ancho disponible */
+    padding: 10px;          /* Espacio interno para que no se vean pequeños */
+    margin-bottom: 15px;    /* Espacio entre campos */
+    border: 1px solid gold; /* Bordes dorados */
+    border-radius: 5px;     /* Esquinas redondeadas */
+    background-color: #222; /* Fondo oscuro */
+    color: white;           /* Texto blanco */
+    font-size: 16px;        /* Tamaño de letra cómodo */
+}
+
+.contacto button {
+    background-color: gold; /* Fondo dorado */
+    color: darkred;         /* color de Texto */
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;        /* Mano al pasar el mouse */
+    transition: 0.3s;
+}
+
+.contacto button:hover {
+    background-color: darkred; /* Fondo rojo oscuro */
+    color: gold;               /* Texto dorado */
+}
